@@ -1,542 +1,1038 @@
 [
   {
-    "id": 37,
-    "name": "Stronger With You",
-    "brand": "EMPORIO ARMANI",
-    "image": "images/Stronger-With-You.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 34,
-    "name": "Le Male Le Parfum",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/JPG-Le-Male-Le-Parfum.jpeg",
-    "price": 849,
-    "oldPrice": 1299,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 20,
-    "name": "Born In Roma Extradose",
-    "brand": "VALENTINO",
-    "image": "images/IMG_4219.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 1,
-    "name": "Essentials Sport",
-    "brand": "LACOSTE",
-    "image": "images/IMG_4388.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Scandal Pour Homme",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/IMG_4354.jpeg",
-    "price": 749,
-    "oldPrice": 1199,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Stronger With You Absolutely",
-    "brand": "EMPORIO ARMANI",
-    "image": "images/IMG_4212.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 5,
-    "name": "Chanel Platinum",
-    "brand": "CHANEL",
-    "image": "images/IMG_4349.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 6,
-    "name": "Cristian Dior Sauvage",
-    "brand": "DIOR",
-    "image": "images/IMG_4386.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 7,
-    "name": "Stronger With You Intensely",
-    "brand": "EMPORIO ARMANI",
-    "image": "images/IMG_4225(1).jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 8,
-    "name": "Born In Roma",
-    "brand": "VALENTINO",
-    "image": "images/IMG_4220.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 9,
-    "name": "Stronger With You Sandalwood",
-    "brand": "EMPORIO ARMANI",
-    "image": "images/IMG_4336(2).jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 10,
-    "name": "Phantom",
-    "brand": "PACO RABANNE",
-    "image": "images/IMG_4342.jpeg",
-    "price": 749,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 11,
-    "name": "Le Male",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/IMG_4339.jpeg",
-    "price": 749,
-    "oldPrice": 1199,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 12,
-    "name": "Born In Roma Green Stravaganza",
-    "brand": "VALENTINO",
-    "image": "images/962D4FF2-1B88-4139-A26D-5123920C9D1D.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 13,
-    "name": "Acqua Di Gio",
-    "brand": "GIORGIO ARMANI",
-    "image": "images/IMG_4333.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 14,
-    "name": "Scandal Absolu",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/IMG_4341(1).jpeg",
-    "price": 749,
-    "oldPrice": 1199,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 15,
-    "name": "Creed Aventus",
-    "brand": "CREED",
-    "image": "images/IMG_4338(1).jpeg",
-    "price": 749,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 16,
-    "name": "Bleu de Chanel",
-    "brand": "CHANEL",
-    "image": "images/IMG_4227.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 17,
-    "name": "Le Male Elixir",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/IMG_4337.jpeg",
-    "price": 749,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 18,
-    "name": "Versace Eros",
-    "brand": "VERSACE",
-    "image": "images/639FF558-4F74-43AA-AA2B-3D1D66D81A20.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 19,
-    "name": "One Milion",
-    "brand": "PACO RABANNE",
-    "image": "images/EEDBFE7D-70C5-46CB-8033-BF35FD8D6C62.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 21,
-    "name": "Le Parfum",
-    "brand": "JEAN PAUL GAULTIER",
-    "image": "images/IMG_4335(1).jpeg",
-    "price": 749,
-    "oldPrice": 1199,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 22,
-    "name": "Tabacco Vanille",
-    "brand": "TOM FORD",
-    "image": "images/IMG_4340.jpeg",
-    "price": 699,
-    "oldPrice": 1099,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 23,
-    "name": "Invictus Onyx",
-    "brand": "PACO RABANNE",
-    "image": "images/IMG_4334.jpeg",
-    "price": 699,
-    "oldPrice": 1199,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів. Натисни на товар, щоб переглянути деталі та додати його в кошик.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
-    "id": 24,
-    "name": "K Eau de Toilette",
-    "brand": "DOLCE & GABBANA",
-    "image": "images/DG-K.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
-  },
-  {
     "id": 25,
-    "name": "Lacoste Essential",
-    "brand": "LACOSTE",
-    "image": "images/Lacoste-Essential.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Afternoon Swim",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-25.jpg",
+    "volume": "100 мл",
+    "description": "Соковитий цитрусовий вибух із прохолодною свіжістю апельсина, мандарина та бергамота. Легкий, чистий і енергійний аромат для тих, хто любить відчуття свіжості.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 26,
-    "name": "Allure Homme Sport",
-    "brand": "CHANEL",
-    "image": "images/Chanel-Allure-Homme-Sport.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "California Dream",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-26.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий чоловічий аромат із виразним характером. Щоб не приписувати йому чужі ноти, точний опис підготуємо після уточнення назви аромату.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 27,
-    "name": "L.12.12 Blanc",
-    "brand": "LACOSTE",
-    "image": "images/Lacoste-L1212-Blanc.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Pacific Chill",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-27.jpg",
+    "volume": "100 мл",
+    "description": "Освіжаючий аромат із цитрусовими та фруктовими відтінками. Нагадує прохолодний напій у спекотний день: бадьорий, чистий і невимушений.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 28,
-    "name": "Sauvage Rouge Elixir",
-    "brand": "DIOR",
-    "image": "images/Dior-Sauvage-Rouge-Elixir.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "L’Immensité",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-28.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий, елегантний і водночас насичений аромат. Цитрусовий початок поєднується з пряними та деревними відтінками, створюючи впевчене щоденне звучання.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 29,
-    "name": "Blue Seduction",
-    "brand": "ANTONIO BANDERAS",
-    "image": "images/Antonio-Banderas-Blue-Seduction.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Ombre Nomade",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-29.jpg",
+    "volume": "100 мл",
+    "description": "Глибокий східний аромат із димними, деревними та пряними відтінками. Насичений, загадковий і стійкий за характером — особливо виразний у прохолодну пору.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 30,
-    "name": "Pour Homme",
-    "brand": "GIVENCHY",
-    "image": "images/Givenchy-Pour-Homme.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "California Dream",
+    "brand": "LOUIS VUITTON",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-30.jpg",
+    "volume": "100 мл",
+    "description": "Ніжний цитрусово-квітковий аромат із м’яким, сонячним настроєм. Легкий, делікатний і затишний, немов теплий вечір біля моря.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 31,
-    "name": "Blue Label",
-    "brand": "GIVENCHY",
-    "image": "images/Givenchy-Blue-Label.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Narcotic Delight",
+    "brand": "INITIO PARFUMS PRIVÉS",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-31.jpg",
+    "volume": "100 мл",
+    "description": "Спокусливий гурманський аромат із солодкими, лікерними та пряними відтінками. Насичений, теплий і виразний — для вечора та особливих моментів.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 32,
-    "name": "Fahrenheit",
-    "brand": "DIOR",
-    "image": "images/Dior-Fahrenheit.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Stronger With You Absolutely",
+    "brand": "EMPORIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-32.jpg",
+    "volume": "100 мл",
+    "description": "Глибокий теплий аромат із ромовими, ванільними та деревними акордами. Солодкий, насичений і трохи димний, створює атмосферу затишку та впевненості.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 33,
-    "name": "Invictus",
-    "brand": "PACO RABANNE",
-    "image": "images/Paco-Rabanne-Invictus.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Tobacco Vanille",
+    "brand": "TOM FORD",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-33.jpg",
+    "volume": "100 мл",
+    "description": "Оксамитова композиція, у якій пряний тютюн зустрічається з кремовою ваніллю, какао та сухими деревними нюансами. Теплий, густий і виразний аромат для прохолодних днів.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 34,
+    "name": "Jazz Club",
+    "brand": "MAISON MARGIELA REPLICA",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-34.jpg",
+    "volume": "100 мл",
+    "description": "Атмосфера затишного джазового бару: ромові акорди, тютюн, ваніль і деревина. Теплий, трохи димний та елегантний аромат для вечірнього настрою.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 35,
-    "name": "Hugo",
-    "brand": "HUGO BOSS",
-    "image": "images/Hugo-Boss-Bottled.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "name": "Le Male Elixir",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-35.jpg",
+    "volume": "100 мл",
+    "description": "Солодкий і насичений аромат із медовою лавандою, ваніллю та тонка-бобами. Теплий, чуттєвий і помітний, особливо гарно звучить у прохолодну погоду.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
   },
   {
     "id": 36,
-    "name": "Yellow Diamond",
+    "name": "Invictus Platinum",
+    "brand": "RABANNE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-36.jpg",
+    "volume": "100 мл",
+    "description": "Енергійний свіжий аромат із цитрусовими, м’ятними та деревними відтінками. Спортивний, чистий і сучасний — чудовий варіант на кожен день.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 37,
+    "name": "Le Beau Le Parfum",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-37.jpg",
+    "volume": "100 мл",
+    "description": "Тропічна композиція з кокосовими, ананасовими та деревними нюансами. Солодка, кремова й сонячна, створює відчуття літнього відпочинку.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 38,
+    "name": "Stronger With You Intensely",
+    "brand": "EMPORIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-38.jpg",
+    "volume": "100 мл",
+    "description": "Яскравий солодко-пряний аромат із ваніллю, корицею та бурштиновим теплом. Насичений, затишний і привабливий для вечора та прохолодної погоди.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 39,
+    "name": "Invictus Victory",
+    "brand": "RABANNE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-39.jpg",
+    "volume": "100 мл",
+    "description": "Контраст свіжих цитрусів і прохолодних прянощів із теплою ванільно-амбровою основою. Виразний, енергійний аромат із вечірнім характером.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 40,
+    "name": "Stronger With You Absolutely",
+    "brand": "EMPORIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-40.jpg",
+    "volume": "100 мл",
+    "description": "Тепла гурманська композиція з ромовими, каштановими та ванільними відтінками. Глибока, солодка й обволікальна — для тих, хто любить насичені аромати.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 42,
+    "name": "Eros Flame",
     "brand": "VERSACE",
-    "image": "images/Versace-Yellow-Diamond.jpeg",
-    "price": 699,
-    "oldPrice": 999,
-    "rating": 4.9,
-    "description": "Популярний аромат для щоденного використання та особливих моментів.",
-    "notes": [
-      "Верхні ноти",
-      "Середні ноти",
-      "Базові ноти"
-    ]
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-42.jpg",
+    "volume": "100 мл",
+    "description": "Яскравий аромат із цитрусовою свіжістю, червоними фруктами та теплими спеціями. Вогняний, солодкуватий і харизматичний, із виразним шлейфом.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 43,
+    "name": "Y Eau de Parfum",
+    "brand": "YVES SAINT LAURENT",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-43.jpg",
+    "volume": "100 мл",
+    "description": "Сучасний аромат із соковитими фруктовими, свіжими та деревними акордами. Поєднує чистоту й елегантність, добре пасує на кожен день.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 44,
+    "name": "Born in Roma Intense",
+    "brand": "VALENTINO",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-44.jpg",
+    "volume": "100 мл",
+    "description": "Насичений солодкий аромат із ванільними, амбровими та пряними відтінками. Елегантний і чуттєвий, створений для вечірніх виходів.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 45,
+    "name": "Born in Roma Green Stravaganza",
+    "brand": "VALENTINO",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-45.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий зелений аромат із цитрусовими та ароматичними нюансами. Легший і бадьоріший за солодкі гурманські композиції, добре пасує на день.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 46,
+    "name": "1 Million",
+    "brand": "RABANNE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-46.jpg",
+    "volume": "100 мл",
+    "description": "Солодкий і впізнаваний аромат із цитрусовими, корицею та теплими амброво-деревними нотами. Яскравий, енергійний і помітний.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 47,
+    "name": "Aventus",
+    "brand": "CREED",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-47.jpg",
+    "volume": "100 мл",
+    "description": "Елегантний деревно-фруктовий аромат із соковитим ананасом, бергамотом і димними деревними відтінками. Свіжий, статусний і багатогранний.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 48,
+    "name": "Sauvage",
+    "brand": "DIOR",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-48.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий аромат із бергамотом, перцевими та амброксановими відтінками. Чистий, пряний і мужній, доречний як удень, так і ввечері.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 49,
+    "name": "1 Million Elixir",
+    "brand": "RABANNE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-49.jpg",
+    "volume": "100 мл",
+    "description": "Густий солодкий аромат із фруктовими, ванільними та амбровими акордами. Теплий, насичений і обволікальний, особливо приємний у прохолодну погоду.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 50,
+    "name": "Dylan Blue",
+    "brand": "VERSACE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-50.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий аромат із цитрусовими, водними та деревними відтінками. Універсальний, трохи пряний і впевнений — гарний вибір на кожен день.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 52,
+    "name": "Bleu de Chanel",
+    "brand": "CHANEL",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-52.jpg",
+    "volume": "100 мл",
+    "description": "Витончена композиція з цитрусовою свіжістю, ароматичними спеціями та сухими деревними нотами. Стриманий, елегантний і універсальний аромат.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 53,
+    "name": "L.12.12",
+    "brand": "LACOSTE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-53.jpg",
+    "volume": "100 мл",
+    "description": "Свіжий зелений аромат із цитрусовими та деревними відтінками. Легкий, чистий і спортивний за настроєм, чудово підходить на день.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 54,
+    "name": "Goddess",
+    "brand": "BURBERRY",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-54.jpg",
+    "volume": "100 мл",
+    "description": "М’який гурманський аромат із ванільною солодкістю та лавандово-квітковими нюансами. Теплий, ніжний і затишний, із делікатним шлейфом.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 55,
+    "name": "Stronger With You Absolutely",
+    "brand": "EMPORIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-55.jpg",
+    "volume": "100 мл",
+    "description": "Тепла композиція з ромовими, ванільними та деревними відтінками. Насичена, солодка й глибока — аромат для вечора та прохолодного сезону.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 56,
+    "name": "Stronger With You Intensely",
+    "brand": "EMPORIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-56.jpg",
+    "volume": "100 мл",
+    "description": "Солодкий пряний аромат із ваніллю, корицею та бурштиновими нюансами. Виразний, затишний і привабливий, добре розкривається в холодну пору.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 57,
+    "name": "Acqua di Giò",
+    "brand": "GIORGIO ARMANI",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-57.jpg",
+    "volume": "100 мл",
+    "description": "Морська свіжість із цитрусовими, зеленими та деревними відтінками. Чистий, легкий і природний аромат для щоденного використання.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 58,
+    "name": "9PM",
+    "brand": "AFNAN",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-58.jpg",
+    "volume": "100 мл",
+    "description": "Солодкий вечірній аромат із яблучними, коричними та ванільно-амбровими відтінками. Теплий, насичений і помітний, особливо в прохолодну погоду.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 59,
+    "name": "Le Male Elixir",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-59.jpg",
+    "volume": "100 мл",
+    "description": "Медово-ванільний аромат із лавандовими та тонка-бобовими нюансами. Густий, солодкий і чуттєвий, створює виразний вечірній настрій.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 60,
+    "name": "Eros",
+    "brand": "VERSACE",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-60.jpg",
+    "volume": "100 мл",
+    "description": "Соковитий аромат із м’ятно-цитрусовою свіжістю та солодкою ванільно-деревною основою. Яскравий, енергійний і універсальний.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 61,
+    "name": "Scandal Pour Homme Absolu",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 749,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-61.jpg",
+    "volume": "100 мл",
+    "description": "Насичений солодко-пряний аромат із теплими деревними та амбровими відтінками. Виразний, глибокий і харизматичний, особливо для вечірнього використання.",
+    "available": true,
+    "prices": {
+      "100": 749,
+      "10": 120,
+      "5": 70,
+      "3": 45
+    }
+  },
+  {
+    "id": 1,
+    "name": "Invictus",
+    "brand": "RABANNE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-01.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий морський аромат із цитрусовими та деревними відтінками. Енергійний і чистий, створює відчуття прохолоди та руху.",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "K",
+    "brand": "DOLCE & GABBANA",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-02.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий деревно-ароматичний аромат із цитрусовими, ялівцевими та пряними нюансами. Стриманий, елегантний і універсальний.",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Clive Christian",
+    "brand": "CLIVE CHRISTIAN",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-03.jpg",
+    "volume": "35 мл",
+    "description": "Вишуканий аромат із багатим, насиченим звучанням. Підкреслює індивідуальність і пасує тим, хто цінує складні та статусні композиції; точні ноти залежать від конкретної версії Clive Christian.",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Aventus",
+    "brand": "CREED",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-04.jpg",
+    "volume": "35 мл",
+    "description": "Фруктово-деревний аромат із соковитим ананасом, цитрусами та димними деревними відтінками. Елегантний і впізнаваний.",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Imagination",
+    "brand": "LOUIS VUITTON",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-05.jpg",
+    "volume": "35 мл",
+    "description": "Чистий цитрусово-ароматичний аромат із чаєвими та пряними нюансами. Свіжий, легкий і витончений, чудово підходить на день.",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Pure XS",
+    "brand": "RABANNE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-06.jpg",
+    "volume": "35 мл",
+    "description": "Солодкий аромат із ванільними, кокосовими та фруктовими відтінками. Грайливий, теплий і помітний, із вечірнім настроєм.",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Acqua di Giò",
+    "brand": "GIORGIO ARMANI",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-07.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий акватичний аромат із цитрусами та зеленими нотами. Легкий, чистий і ненав’язливий — на кожен день.",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Oud for Greatness",
+    "brand": "INITIO PARFUMS PRIVÉS",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-08.jpg",
+    "volume": "35 мл",
+    "description": "Глибокий східний аромат із насиченим удом, шафраном і пряними деревними акордами. Сильний, теплий і виразний.",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "CH Men",
+    "brand": "CAROLINA HERRERA",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-09.jpg",
+    "volume": "35 мл",
+    "description": "Елегантний аромат із шкіряними, деревними та пряними нюансами. Стриманий, стильний і трохи зухвалий.",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Bleu de Chanel",
+    "brand": "CHANEL",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-10.jpg",
+    "volume": "35 мл",
+    "description": "Свіжа цитрусова композиція з ароматичними спеціями та деревною основою. Чиста, елегантна й універсальна.",
+    "available": true
+  },
+  {
+    "id": 11,
+    "name": "Angels’ Share",
+    "brand": "KILIAN PARIS",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-11.jpg",
+    "volume": "35 мл",
+    "description": "Гурманський аромат із коньячними, коричними та солодкими деревними відтінками. Теплий, десертний і затишний.",
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "Le Male",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-12.jpg",
+    "volume": "35 мл",
+    "description": "Класичний аромат із лавандою, м’ятою, ваніллю та пряними нюансами. Свіжий на початку й теплий у шлейфі.",
+    "available": true
+  },
+  {
+    "id": 13,
+    "name": "Black Afgano",
+    "brand": "NASOMATTO",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-13.jpg",
+    "volume": "35 мл",
+    "description": "Темний, насичений аромат із димними, деревними та смолистими відтінками. Незвичайний, глибокий і характерний.",
+    "available": true
+  },
+  {
+    "id": 14,
+    "name": "Black Phantom",
+    "brand": "KILIAN PARIS",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-14.jpg",
+    "volume": "35 мл",
+    "description": "Солодкий гурманський аромат із ромом, темним шоколадом, кавою та деревними нюансами. Глибокий і вечірній.",
+    "available": true
+  },
+  {
+    "id": 15,
+    "name": "Blue Seduction",
+    "brand": "ANTONIO BANDERAS",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-15.jpg",
+    "volume": "35 мл",
+    "description": "Легкий свіжий аромат із фруктовими, водними та деревними відтінками. Невимушений, чистий і повсякденний.",
+    "available": true
+  },
+  {
+    "id": 16,
+    "name": "1 Million",
+    "brand": "RABANNE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-16.jpg",
+    "volume": "35 мл",
+    "description": "Солодкий аромат із цитрусами, корицею та теплою амбровою основою. Яскравий, помітний і енергійний.",
+    "available": true
+  },
+  {
+    "id": 17,
+    "name": "Oud for Greatness",
+    "brand": "INITIO PARFUMS PRIVÉS",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-17.jpg",
+    "volume": "35 мл",
+    "description": "Насичений удовий аромат із шафраном, мускусом і теплими деревними акордами. Виразний, пряний і стійкий за характером.",
+    "available": true
+  },
+  {
+    "id": 18,
+    "name": "Ombre Nomade",
+    "brand": "LOUIS VUITTON",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-18.jpg",
+    "volume": "35 мл",
+    "description": "Східний аромат із димним удом, трояндовими та пряними відтінками. Глибокий, загадковий і насичений.",
+    "available": true
+  },
+  {
+    "id": 19,
+    "name": "Invictus",
+    "brand": "RABANNE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-19.jpg",
+    "volume": "35 мл",
+    "description": "Морська свіжість із цитрусовими та деревними нюансами. Спортивний, чистий і бадьорий аромат.",
+    "available": true
+  },
+  {
+    "id": 20,
+    "name": "Scandal Pour Homme",
+    "brand": "JEAN PAUL GAULTIER",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-20.jpg",
+    "volume": "35 мл",
+    "description": "Солодкий аромат із карамельними, деревними та пряними відтінками. Теплий, привабливий і виразний.",
+    "available": true
+  },
+  {
+    "id": 21,
+    "name": "Eros",
+    "brand": "VERSACE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-21.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий аромат із м’ятою та цитрусами, що переходить у солодку ванільно-деревну основу. Яскравий і харизматичний.",
+    "available": true
+  },
+  {
+    "id": 22,
+    "name": "L.12.12 Blanc",
+    "brand": "LACOSTE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-22.jpg",
+    "volume": "35 мл",
+    "description": "Чистий свіжий аромат із цитрусовими, зеленими та деревними нотами. Легкий, охайний і спортивний.",
+    "available": true
+  },
+  {
+    "id": 23,
+    "name": "Sauvage",
+    "brand": "DIOR",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-23.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий пряний аромат із бергамотом, перцем та амброксановим деревним характером. Універсальний і виразний.",
+    "available": true
+  },
+  {
+    "id": 24,
+    "name": "Essential",
+    "brand": "LACOSTE",
+    "price": 249,
+    "old": 0,
+    "category": "Чоловічі",
+    "tag": "",
+    "color": "#888888",
+    "image": "images/perfume-24.jpg",
+    "volume": "35 мл",
+    "description": "Свіжий зелено-цитрусовий аромат із м’якою деревною основою. Стриманий і легкий для щоденного використання.",
+    "available": true
   }
 ]

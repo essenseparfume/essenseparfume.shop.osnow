@@ -1,0 +1,19 @@
+ESSENSE — версія з підключенням каталогу до Supabase
+
+Що змінено:
+- Додано Supabase JS v2.
+- Каталог спочатку завантажується з таблиці public.products.
+- Фото товарів беруться з публічного Storage bucket perfume-images.
+- Якщо Supabase недоступний, сайт автоматично використовує products.json.
+- Ключ у supabase-config.js — Publishable key, призначений для браузера. Secret key тут НЕ використовується.
+
+Налаштування, які вже внесені:
+- Project URL: https://mbgcnrnlhxldlqzhrpzn.supabase.co
+- Bucket: perfume-images
+- Шлях до фото в таблиці image має відповідати шляху в bucket, наприклад images/perfume-25.jpg.
+
+Важливо:
+- Для читання public.products має бути увімкнена SELECT policy для anon.
+- Для читання фотографій bucket perfume-images має бути public.
+- Ця збірка підключає лише читання каталогу. Адмін-панель, завантаження фото, редагування товарів і Telegram-сповіщення ще не підключені.
+- Не додавайте Supabase Secret key до файлів сайту.
