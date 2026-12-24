@@ -129,3 +129,21 @@ html:has(.ei) body {
 .ei-logo {
   z-index: 5;
 }
+/* ESSENSE — SMALL BOTTLE LEFT */
+#intro .ei-bottle {
+  display: block !important;
+  position: absolute !important;
+  left: 12% !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: 20% !important;
+  width: 13px !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 20 !important;
+  transform: none !important;
+  translate: none !important;
+}
