@@ -193,3 +193,33 @@
     })(start);
   }
 })();
+/* ESSENSE — FIX BOTTLE ON MOBILE */
+#intro .ei-bottle {
+  display: block !important;
+  position: absolute !important;
+  left: 50% !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: 12% !important;
+  width: min(150px, 22vh) !important;
+  height: auto !important;
+  max-height: 24vh !important;
+  object-fit: contain !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 20 !important;
+  transform: translateX(-50%) !important;
+  translate: none !important;
+}
+
+#intro canvas {
+  z-index: 5 !important;
+  pointer-events: none !important;
+}
+
+@media (max-width: 700px) {
+  #intro .ei-bottle {
+    width: min(130px, 19vh) !important;
+    bottom: 13% !important;
+  }
+}
