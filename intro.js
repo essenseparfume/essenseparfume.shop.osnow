@@ -15,6 +15,7 @@
 
   let W, H, raf, t0, sparks = [], closing = false;
 
+  // Блокуємо прокручування під час заставки
   const oldHtmlOverflow = document.documentElement.style.overflow;
   const oldBodyOverflow = document.body.style.overflow;
   document.documentElement.style.overflow = 'hidden';
@@ -163,6 +164,7 @@
       removeEventListener('resize', size);
       root.remove();
 
+      // Повертаємо прокручування після заставки
       document.documentElement.style.overflow = oldHtmlOverflow;
       document.body.style.overflow = oldBodyOverflow;
     };
