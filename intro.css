@@ -105,3 +105,27 @@ html:has(.ei) body {
     height: 100%;
   }
 }
+/* FIX: флакон на iPhone */
+.ei-bottle {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 10 !important;
+  position: absolute !important;
+  left: 50% !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: 12% !important;
+  width: min(150px, 24vh) !important;
+  height: auto !important;
+  translate: -50% 0 !important;
+  animation: eiIn .7s .2s forwards !important;
+}
+
+.ei canvas {
+  z-index: 1;
+}
+
+.ei-logo {
+  z-index: 5;
+}
