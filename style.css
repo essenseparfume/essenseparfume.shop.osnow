@@ -1294,3 +1294,26 @@ body{padding-bottom:76px !important}
 @keyframes essenseSuccessIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 
 .checkout-promo{margin:18px 0 12px;padding:14px;border:1px solid rgba(210,190,145,.22);border-radius:12px;background:rgba(255,255,255,.025)}.checkout-promo>label{display:block;margin-bottom:9px;font-size:12px;letter-spacing:.5px}.checkout-promo-row{display:flex;gap:8px}.checkout-promo-row input{min-width:0;flex:1;text-transform:none}.checkout-promo-row button{border:1px solid #cbb98c;background:#cbb98c;color:#111;border-radius:8px;padding:0 14px;font-size:11px;font-weight:800;white-space:nowrap}.promo-feedback{min-height:16px;margin:8px 0 0;font-size:11px;color:#cbb98c}.promo-feedback.error{color:#ff9b9b}.promo-discount-row strong{color:#9fce9d}
+/* FIX: прибрати горизонтальне прокручування сторінки */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden !important;
+}
+
+body {
+  position: relative;
+}
+
+@media (max-width: 650px) {
+  .site,
+  .header,
+  .catalog,
+  .promo-banner,
+  .hero-banner,
+  footer {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
