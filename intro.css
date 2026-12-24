@@ -56,3 +56,52 @@
 .ei-beam,.ei-floor{animation-duration:.4s;animation-delay:0s}
 .ei-bottle{animation:eiIn .3s forwards}
 .ei-end p{transition-duration:.35s}
+/* ESSENSE INTRO — iPhone fullscreen fix */І
+/* Заставка на весь екран */
+.ei {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  min-height: 100svh;
+  max-height: none !important;
+  overflow: hidden !important;
+  touch-action: none;
+  overscroll-behavior: none;
+}
+
+/* Прибрати кнопку пропуску */
+.ei-skip {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Заборонити прокручування сторінки під час заставки */
+html:has(.ei),
+body:has(.ei) {
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+}
+
+/* Прибрати зайві відступи */
+html:has(.ei) body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Повноекранна композиція на телефоні */
+@media (max-width: 700px) {
+  .ei-stage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .ei canvas {
+    width: 100%;
+    height: 100%;
+  }
+}
