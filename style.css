@@ -1346,3 +1346,16 @@ body::after {
   from { transform: translateY(-100px); }
   to { transform: translateY(350px); }
 }
+/* ESSENSE SNOW FIX */
+body {
+  position: relative;
+}
+
+body > canvas {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  pointer-events: none !important;
+  z-index: 999999 !important;
+}
