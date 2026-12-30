@@ -1317,3 +1317,32 @@ body {
     box-sizing: border-box;
   }
 }
+/* ESSENSE — легкий сніг */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -100px 0 0;
+  pointer-events: none;
+  z-index: 9999;
+  background-image:
+    radial-gradient(2px 2px at 40px 60px, #fff 99%, transparent),
+    radial-gradient(2px 2px at 120px 180px, #fff 99%, transparent),
+    radial-gradient(3px 3px at 220px 90px, #fff 99%, transparent),
+    radial-gradient(2px 2px at 300px 250px, #fff 99%, transparent),
+    radial-gradient(2px 2px at 400px 140px, #fff 99%, transparent);
+  background-size: 450px 350px;
+  animation: essenseSnow 18s linear infinite;
+  opacity: 0.45;
+}
+
+body::after {
+  background-size: 600px 450px;
+  animation-duration: 28s;
+  opacity: 0.25;
+}
+
+@keyframes essenseSnow {
+  from { transform: translateY(-100px); }
+  to { transform: translateY(350px); }
+}
