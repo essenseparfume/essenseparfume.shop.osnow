@@ -489,3 +489,41 @@ async function loadEssenseProducts() {
   }
 }
 loadEssenseProducts();
+// ESSENSE — легкий сніг
+(() => {
+  const canvas = document.createElement("canvas");
+  canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9998";
+  document.body.appendChild(canvas);
+
+  const ctx = canvas.getContext("2d");
+  let w, h;
+  const flakes = Array.from({length: 25}, () => ({
+    x: Math.random() * innerWidth,
+    y: Math.random() * innerHeight,
+    r: Math.random() * 1.5 + 0.7,
+    speed: Math.random() * 0.5 + 0.3
+  }));
+
+  function resize() {
+    w = canvas.width = innerWidth;
+    h = canvas.height = innerHeight;
+  }
+
+  function snow() {
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = "rgba(255,255,255,.75)";
+    flakes.forEach(f => {
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fill();
+      f.y += f.speed;
+      f.x += 0.2;
+      if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
+    });
+    requestAnimationFrame(snow);
+  }
+
+  resize();
+  window.addEventListener("resize", resize);
+  snow();
+})();
